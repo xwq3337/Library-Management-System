@@ -11,7 +11,7 @@ class MainWindow(QMainWindow):
         self.setWindowIcon(QIcon("../pic/icon.ico"))
         self.setWindowTitle("图书管理后台")
         self.setFixedSize(size[0], size[1])
-        self.setStyleSheet("background-color:rgb(255,255,255)")
+        self.setStyleSheet("{background-color:rgb(255,255,255)}")
         self.init_widget()
 
     def init_widget(self):
@@ -19,7 +19,7 @@ class MainWindow(QMainWindow):
         self.widget_menu = QWidget(self)
         self.widget_menu.setObjectName("widget_menu")
         self.widget_menu.setGeometry(QRect(0, 0, 1024, 50))
-        self.widget_menu.setStyleSheet("QWidget{background-color:rgb(255,255,255);border:1px solid balck;}")
+        self.widget_menu.setStyleSheet("QWidget{background-color:rgb(255,255,255);border:1px solid black}")
         # 主窗口
         self.main_widget = QWidget(self)
         self.main_widget.setGeometry(QRect(0, 80, 1024, 600))
@@ -33,7 +33,7 @@ class MainWindow(QMainWindow):
         self.notice = QPlainTextEdit()
         self.notice.setReadOnly(True)
         self.notice.setFont(font(20))
-        self.notice.setStyleSheet("QPlainTextEdit{background-color:rgb(200,223,200);border:none});}")
+        self.notice.setStyleSheet("QPlainTextEdit{background-color:rgb(200,223,200);border:none}")
         self.notice.setGeometry(QRect(320, 2, 600, 40))
         self.notice.setParent(self.text_widget)
 

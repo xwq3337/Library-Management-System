@@ -19,7 +19,7 @@ class scanner(QLineEdit):
         self.hide()
         self.setGeometry(QRect(pos[0], pos[1], editor[0], editor[1]))
         self.setParent(main_widget)
-        self.setStyleSheet("QLineEdit{background-color:rgb(255,255,255);border:none});}")
+        self.setStyleSheet("QLineEdit { background-color: rgb(255, 255, 255); border: none; }")
         self.textChanged[str].connect(tgr)
 
 
@@ -30,7 +30,7 @@ class printer(QPlainTextEdit):
         self.setFont(font(wsize))
         self.setPlainText(text)
         self.hide()
-        self.setStyleSheet("QPlainTextEdit{background-color:rgb(244,244,244);border:none});}")
+        self.setStyleSheet("QPlainTextEdit{background-color:rgb(244,244,244);border:none;}")
         self.setGeometry(QRect(pos[0], pos[1], width, height))
         self.setParent(main_widget)
 
