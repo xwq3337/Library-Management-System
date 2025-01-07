@@ -26,7 +26,6 @@ class DBConnect:
         except:
             self.conn.rollback()
             response = self.cache.query(sql)
-        print(response)
         return response
 
     def updateBook(self, Book):
@@ -41,7 +40,6 @@ class DBConnect:
     def insertBook(self, Book):
         sql = (f"INSERT INTO book VALUES ('{Book.number}','{Book.name}','{Book.author}','{Book.publisher}',"
                f"'{Book.pdate}','{Book.price}','{Book.quantity}')")
-        print(sql)
         self.execute(sql)
 
     def insertUser(self, User):
@@ -92,7 +90,6 @@ class DBConnect:
 
     def selectRecordWithBook(self, name):
         sql = f"SELECT sum(operation) FROM record WHERE bookname = '{name}'"
-        print(sql)
         return self.execute(sql)
 
     def selectRecordWithUser(self, userid):
