@@ -3,6 +3,7 @@
 
 环境
     mysql(已经有三个表)
+    python 3.12(最好)
     
 
 ```shell
